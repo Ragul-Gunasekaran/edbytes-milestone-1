@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EdBytes Milestone 1 (beginner-20261028): Interactive guide, announcement template, completion checklist, and privacy checklist for announcing your EdBytes internship on LinkedIn." />
+  <title>EdBytes Milestone 1 — LinkedIn Internship Announcement Guide</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M9 10h14v3H12.5v2.5H21v3h-8.5V21H23v3H9V10z' fill='%23ffffff'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="EdBytes Milestone 1 Home">
+        <span class="brand-mark" aria-hidden="true">E1</span>
+        <span class="brand-text">
+          <span class="brand-title">EdBytes</span>
+          <span class="brand-subtitle">Milestone 1 · beginner-20261028</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="#home">Home</a></li>
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#getting-started">Getting Started</a></li>
+          <li><a class="nav-link" href="#guide">Guide</a></li>
+          <li><a class="nav-link" href="#example-output">Example</a></li>
+          <li><a class="nav-link" href="#template">Template</a></li>
+          <li><a class="nav-link" href="#completion-checklist">Completion</a></li>
+          <li><a class="nav-link" href="#privacy-checklist">Privacy</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+          title="Toggle color theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home -->
+    <section id="home" class="hero-section">
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-content">
+            <div class="badge-row">
+              <span class="pill pill-accent">EdBytes Onboarding</span>
+              <span class="pill">Revision: <code>beginner-20261028</code></span>
+            </div>
+            <h1>Milestone 1: Announce your EdBytes internship on LinkedIn</h1>
+            <p class="hero-lead">
+              Write a short LinkedIn post about your project-based EdBytes internship and learning goal.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#getting-started">
+                Get Started
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="#template">Open Announcement Template</a>
+            </div>
+          </div>
+
+          <aside class="hero-summary-card" aria-label="Milestone overview">
+            <h2 class="card-eyebrow">At a Glance</h2>
+            <dl class="meta-grid">
+              <div class="meta-item">
+                <dt>Preparation</dt>
+                <dd>A LinkedIn account and your EdBytes workspace details.</dd>
+              </div>
+              <div class="meta-item">
+                <dt>Hands-on Estimate</dt>
+                <dd>15–30 minutes (installation, download, or render time may be extra).</dd>
+              </div>
+              <div class="meta-item">
+                <dt>Required Deliverable</dt>
+                <dd>One public HTTPS LinkedIn post link submitted for mentor review.</dd>
+              </div>
+              <div class="meta-item">
+                <dt>Cost &amp; Repository</dt>
+                <dd>Free tasks and reviews. No GitHub repository or video is required.</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About the Milestone -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">01 · Overview</span>
+          <h2>About the Milestone</h2>
+          <p class="section-subtitle">
+            Understand the scope, framing guidelines, and submission policy for your first EdBytes milestone.
+          </p>
+        </div>
+
+        <div class="card-grid two-col">
+          <article class="card">
+            <h3>Programme Framing</h3>
+            <p>
+              This first milestone is a LinkedIn internship announcement. Review your domain and programme details in the EdBytes workspace before writing.
+            </p>
+            <ul class="clean-list">
+              <li>Describe this as a <strong>remote, project-based learning internship</strong>.</li>
+              <li>Do <strong>not</strong> claim employment, a stipend, or a guaranteed job.</li>
+              <li>Your internship tasks and mentor reviews are free.</li>
+              <li>You do not need a GitHub repository or a video for this milestone.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Task &amp; Evidence Policy</h3>
+            <p>
+              Follow authentic learning practices while completing and submitting your work:
+            </p>
+            <ul class="clean-list">
+              <li>Complete TODOs and record your own observations; downloading a starter pack is not task completion.</li>
+              <li>Use only fictional or local authorised practice data.</li>
+              <li>View-only source folders and screenshots are accepted where the stated task permits them; public social accounts are not compulsory.</li>
+              <li>Pending and approved evidence stays locked. Existing submitted work retains its saved instructions and review history; a requested revision uses the current task instructions.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Getting Started -->
+    <section id="getting-started" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">02 · Preparation</span>
+          <h2>Getting Started</h2>
+          <p class="section-subtitle">
+            Gather your workspace information and review the starter pack files in order.
+          </p>
+        </div>
+
+        <div class="steps-row">
+          <article class="step-card">
+            <span class="step-number">1</span>
+            <h3>Verify Prerequisites</h3>
+            <p>
+              Ensure you have access to a LinkedIn account and your EdBytes workspace details, including your assigned internship domain and programme information.
+            </p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">2</span>
+            <h3>Start With Template &amp; Privacy</h3>
+            <p>
+              Begin with <code>linkedin-announcement-template.md</code> and <code>privacy-checklist.md</code> so your post structure and privacy boundaries are clear from the start.
+            </p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">3</span>
+            <h3>Read the Guide &amp; Pass Checklist</h3>
+            <p>
+              Review <code>guide.md</code> and <code>PASS-CHECKLIST.md</code> carefully so every required check is met before you publish or submit.
+            </p>
+          </article>
+        </div>
+
+        <div class="card starter-pack-card">
+          <div class="starter-pack-header">
+            <div>
+              <h3>Starter Pack Reference</h3>
+              <p>
+                The optional starter pack contains the draft template and privacy checklist from the public EdBytes curriculum archive:
+              </p>
+            </div>
+            <a
+              class="btn btn-outline"
+              href="https://api.edbytes.in/api/v1/public/curriculum/TASK-ONBOARDING/starter.zip"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Starter Pack ZIP
+            </a>
+          </div>
+          <div class="file-pills">
+            <span class="file-pill"><code>START-HERE.md</code> — Milestone brief &amp; prep</span>
+            <span class="file-pill"><code>guide.md</code> — Step-by-step instructions</span>
+            <span class="file-pill"><code>EXAMPLE-OUTPUT.md</code> — Target output shape</span>
+            <span class="file-pill"><code>linkedin-announcement-template.md</code> — Draft template</span>
+            <span class="file-pill"><code>PASS-CHECKLIST.md</code> — Required checks</span>
+            <span class="file-pill"><code>privacy-checklist.md</code> — Pre-publish privacy rules</span>
+            <span class="file-pill"><code>LICENSE.txt</code> — CC0 1.0 starter pack licence</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Project Guide -->
+    <section id="guide" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">03 · Step-by-Step</span>
+          <h2>Project Guide</h2>
+          <p class="section-subtitle">
+            Complete each stage in sequence — estimated hands-on time: 15–30 minutes.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-marker">Step 1</div>
+            <div class="timeline-body">
+              <h3>Draft Your Post in Your Own Words</h3>
+              <p>
+                Sign in to LinkedIn and choose <strong>Start a post</strong>. Write in your own words and replace every bracketed example from the draft template before publishing.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker">Step 2</div>
+            <div class="timeline-body">
+              <h3>Satisfy All Four Required Checks</h3>
+              <div class="checks-grid">
+                <div class="check-box">
+                  <span class="check-label">Required Check 1</span>
+                  <p>Mention EdBytes and your internship domain in your own words.</p>
+                </div>
+                <div class="check-box">
+                  <span class="check-label">Required Check 2</span>
+                  <p>Describe one skill or project you plan to practise and include <code>#EdBytes</code>.</p>
+                </div>
+                <div class="check-box">
+                  <span class="check-label">Required Check 3</span>
+                  <p>Publish with the audience set to <strong>Anyone</strong>, without sharing private contact details.</p>
+                </div>
+                <div class="check-box">
+                  <span class="check-label">Required Check 4</span>
+                  <p>Open the individual post, copy its public link, and submit that link for mentor review.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker">Step 3</div>
+            <div class="timeline-body">
+              <h3>Protect Private Details &amp; Media</h3>
+              <p>
+                Keep your email, phone, account details, and private offer-letter information out of the public post. An image is optional; do not upload someone else’s photograph or credentials.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-marker">Step 4</div>
+            <div class="timeline-body">
+              <h3>Verify in a Private Window &amp; Submit</h3>
+              <p>
+                Copy the URL of the individual post — normally <code>https://www.linkedin.com/posts/...</code> or <code>https://www.linkedin.com/feed/update/urn:li:activity:...</code>. A LinkedIn profile or company page link is not the deliverable.
+              </p>
+              <p class="muted-note">
+                Submit the single public post link for mentor review after checking it in a private browser window. Contact support if LinkedIn sharing is unavailable.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Example Output -->
+    <section id="example-output" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">04 · Deliverable Format</span>
+          <h2>Example Output</h2>
+          <p class="section-subtitle">
+            Target shape, not a substitute for your work.
+          </p>
+        </div>
+
+        <div class="card-grid two-col">
+          <article class="card">
+            <h3>What Mentor Review Expects</h3>
+            <p>
+              Your submission should be <strong>one public HTTPS LinkedIn post link</strong> — never a LinkedIn profile URL or company page URL.
+            </p>
+            <div class="url-examples">
+              <div class="url-example valid">
+                <span class="status-badge status-valid">Accepted Shape</span>
+                <code>https://www.linkedin.com/posts/...</code>
+                <code>https://www.linkedin.com/feed/update/urn:li:activity:...</code>
+              </div>
+              <div class="url-example invalid">
+                <span class="status-badge status-invalid">Not Deliverable</span>
+                <code>https://www.linkedin.com/in/...</code>
+                <code>https://www.linkedin.com/company/...</code>
+              </div>
+            </div>
+            <p class="review-note">
+              <strong>Review Guidance:</strong> Show each required check and explain one decision in your own words.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Local URL Format Checker</h3>
+            <p>
+              Paste your copied LinkedIn URL below to verify locally in your browser whether it matches an individual post URL shape before submitting. Nothing is transmitted or stored.
+            </p>
+            <div class="form-group">
+              <label for="urlCheckerInput">LinkedIn Post URL</label>
+              <div class="input-row">
+                <input
+                  type="url"
+                  id="urlCheckerInput"
+                  placeholder="https://www.linkedin.com/posts/..."
+                  autocomplete="off"
+                />
+                <button type="button" class="btn btn-secondary btn-sm" id="clearUrlBtn">Clear</button>
+              </div>
+            </div>
+            <div class="validator-result" id="urlCheckerResult" aria-live="polite">
+              Enter a URL above to check its format.
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. LinkedIn Announcement Template -->
+    <section id="template" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">05 · Draft Workspace</span>
+          <h2>LinkedIn Announcement Template</h2>
+          <p class="section-subtitle">
+            Replace every bracketed phrase and use your own words. Publish to Anyone and submit the individual post link.
+          </p>
+        </div>
+
+        <div class="card-grid two-col template-grid">
+          <article class="card">
+            <div class="card-title-row">
+              <h3>Original Template</h3>
+              <button type="button" class="btn btn-outline btn-sm" id="copyRawTemplateBtn">
+                Copy Original
+              </button>
+            </div>
+            <p class="muted-note">
+              From <code>linkedin-announcement-template.md</code> (no repository or video is required):
+            </p>
+            <pre class="template-code" id="rawTemplateText">I am starting a free, project-based EdBytes internship in [your domain]. I plan to practise [one skill] by building [one project goal]. I will share what I learn as I complete the guided tasks.
+
+#EdBytes</pre>
+
+            <div class="template-inputs">
+              <h4>Interactive Draft Helper (Local Only)</h4>
+              <p class="muted-note">
+                Fill in your own EdBytes workspace details below to preview your draft locally before rewriting it in your own words.
+              </p>
+              <div class="form-group">
+                <label for="domainInput"><code>[your domain]</code></label>
+                <input type="text" id="domainInput" placeholder="Enter your domain from EdBytes workspace" autocomplete="off" />
+              </div>
+              <div class="form-group">
+                <label for="skillInput"><code>[one skill]</code></label>
+                <input type="text" id="skillInput" placeholder="Enter one skill you plan to practise" autocomplete="off" />
+              </div>
+              <div class="form-group">
+                <label for="goalInput"><code>[one project goal]</code></label>
+                <input type="text" id="goalInput" placeholder="Enter one project goal" autocomplete="off" />
+              </div>
+            </div>
+          </article>
+
+          <article class="card preview-card">
+            <div class="card-title-row">
+              <h3>Draft Preview</h3>
+              <div class="btn-group">
+                <button type="button" class="btn btn-secondary btn-sm" id="resetTemplateBtn">Reset</button>
+                <button type="button" class="btn btn-primary btn-sm" id="copyDraftBtn">Copy Draft</button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="draftPreviewTextarea">Edit in your own words</label>
+              <textarea id="draftPreviewTextarea" rows="7" spellcheck="true"></textarea>
+            </div>
+
+            <div class="draft-diagnostics" id="draftDiagnostics" aria-live="polite"></div>
+
+            <div class="copy-toast" id="copyFeedback" role="status" aria-live="polite"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Completion Checklist -->
+    <section id="completion-checklist" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">06 · Pass Criteria</span>
+          <h2>Completion Checklist</h2>
+          <p class="section-subtitle">
+            Required checks from <code>PASS-CHECKLIST.md</code>. Your progress is saved locally in your browser.
+          </p>
+        </div>
+
+        <div class="card checklist-card">
+          <div class="checklist-header">
+            <div>
+              <h3>Required Checks</h3>
+              <p class="checklist-count" id="completionCount">0 of 4 completed</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="resetCompletionBtn">Reset</button>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill" id="completionProgress"></div>
+          </div>
+
+          <ul class="interactive-checklist" data-checklist="completion">
+            <li>
+              <label class="checklist-item">
+                <input type="checkbox" data-check-id="comp-1" />
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span class="check-text">Mention EdBytes and your internship domain in your own words.</span>
+              </label>
+            </li>
+            <li>
+              <label class="checklist-item">
+                <input type="checkbox" data-check-id="comp-2" />
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span class="check-text">Describe one skill or project you plan to practise and include <code>#EdBytes</code>.</span>
+              </label>
+            </li>
+            <li>
+              <label class="checklist-item">
+                <input type="checkbox" data-check-id="comp-3" />
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span class="check-text">Publish with the audience set to Anyone, without sharing private contact details.</span>
+              </label>
+            </li>
+            <li>
+              <label class="checklist-item">
+                <input type="checkbox" data-check-id="comp-4" />
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span class="check-text">Open the individual post, copy its public link and submit that link for mentor review.</span>
+              </label>
+            </li>
+          </ul>
+
+          <div class="callout callout-info">
+            <strong>Optional, not required for approval:</strong> An optional original image; following or tagging a company page is not required.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Privacy Checklist -->
+    <section id="privacy-checklist" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">07 · Safety &amp; Accuracy</span>
+          <h2>Privacy Checklist</h2>
+          <p class="section-subtitle">
+            Verify every item from <code>privacy-checklist.md</code> before publishing publicly on LinkedIn.
+          </p>
+        </div>
+
+        <div class="card checklist-card">
+          <div class="checklist-header">
+            <div>
+              <h3>Before Publishing</h3>
+              <p class="checklist-count" id="privacyCount">0 of 5 verified</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="resetPrivacyBtn">Reset</button>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <div class="progress-fill progress-fill-emerald" id="privacyProgress"></div>
+          </div>
+
+          <ul class="interactive-checklist" data-checklist="privacy">
+            <li>
+              <label class="checklist-item">
+                <input type="checkbox" data-check-id="priv-1" />
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span class="check-text">Mention EdBytes and your domain accurately.</span>
+              </label>
+            </li>
+            <li>
+              <label class="checklist-item">
+                <input type="checkbox" data-check-id="priv-2" />
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span class="check-text">Add one learning goal and <code>#EdBytes</code>.</span>
+              </label>
+            </li>
+            <li>
+              <label class="checklist-item">
+                <input type="checkbox" data-check-id="priv-3" />
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span class="check-text">Remove your private phone, email and offer-letter contact details.</span>
+              </label>
+            </li>
+            <li>
+              <label class="checklist-item">
+                <input type="checkbox" data-check-id="priv-4" />
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span class="check-text">Do not claim employment, a stipend or guaranteed placement.</span>
+              </label>
+            </li>
+            <li>
+              <label class="checklist-item">
+                <input type="checkbox" data-check-id="priv-5" />
+                <span class="checkbox-box" aria-hidden="true"></span>
+                <span class="check-text">Copy the individual post URL, not your profile URL.</span>
+              </label>
+            </li>
+          </ul>
+
+          <div class="callout callout-warning">
+            <strong>Reminder:</strong> Keep your email, phone, account details and private offer-letter information out of the public post. Do not upload someone else’s photograph or credentials.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-license">
+        <h2>Licence Notice</h2>
+        <p>
+          Synthetic worksheets, code and teaching assets in this starter pack are provided by EdBytes under CC0 1.0 for unrestricted learning/reuse. No third-party brand, software or terminology licence is granted. Tool software retains its own licence.
+        </p>
+      </div>
+      <div class="footer-meta">
+        <p>EdBytes Milestone 1 · Revision <code>beginner-20261028</code></p>
+        <a class="back-to-top" href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
